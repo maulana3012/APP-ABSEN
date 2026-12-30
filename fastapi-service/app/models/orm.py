@@ -15,7 +15,7 @@ class Student(Base):
     nama = Column(String(100), nullable=False)
     prodi = Column(String(100), nullable=False)
     kelas = Column(String(50), nullable=False)
-    
+
     attendances = relationship("Attendance", back_populates="student")
 
 class Attendance(Base):

@@ -35,4 +35,8 @@ return [
         ],
     ],
 
+    'fastapi' => [
+        'url' => env('FASTAPI_SERVICE_URL', env('FASTAPI_BASE_URL', 'http://fastapi-service:8000')),
+    ],
+
 ];
